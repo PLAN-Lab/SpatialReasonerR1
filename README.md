@@ -75,7 +75,7 @@ ______________________________________________________________________
 
 ## References
 
-:star: If you find this work useful, please cite our [paper](https://arxiv.org/pdf/2512.10952)
+:star: If you find this work useful, please cite our [paper](https://arxiv.org/pdf/2506.21656)
 
 ```
 @article{shen2025fine,
